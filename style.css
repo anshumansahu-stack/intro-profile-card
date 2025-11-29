@@ -1,0 +1,90 @@
+#box{
+    box-sizing: border-box;
+    max-width: 500px;
+    width: 90%;
+    margin-left: auto;
+    margin-right: auto;
+    border: solid orange 10px;
+    border-radius: 15px;
+    background-color: lightyellow;
+    padding: 20px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.15);
+}
+section{
+    margin-bottom: 20px;
+}
+body {
+  font-family: Inter, "Open Sans", sans-serif;
+}
+h3 {
+    text-align: center;
+  font-family: Poppins, Montserrat, sans-serif;
+  font-size: 30px;
+}
+p{
+    text-align: justify;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.skills{
+    font-family: Poppins, montserrat, nunito;
+    color:white;
+    font-size: 15px;
+    font-weight: bold;
+    padding-right: 10px;
+    padding-left: 10px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    border: solid black 3px;
+    border-radius: 10%;
+    background-color: darkorange;
+    display:inline-block;
+    margin: 5px 10px;
+    box-shadow: 0px 6px 12px rgba(0, 0, 0, 0.15);
+    cursor: pointer;
+}
+.skills:hover{
+    transform: scale(1.1);
+    transition: all 0.3s ease-in-out;
+    background-color: gold;
+    color:black;
+}
+p{
+    line-height: 1.6;
+    font-family: Inter, Open sans;
+    font-size: 16px;
+}
+#myphoto{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 50%;
+    border: solid black 5px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.15);
+    max-width: 200px;
+    width: 50%; 
+}
+#links{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+}
+.logo{
+    box-sizing: border-box;
+    display: inline-block;
+    margin: 10px 15px;
+    border: solid black 2px ;
+    border-radius: 10%;
+    padding: 5px;
+    background-color: darkgoldenrod;
+    cursor:pointer;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.15);
+}
+.logo:hover{
+    transform: scale(1.1);
+    transition: all 0.3s ease-in-out;
+    background-color: lightyellow;
+}
+.skills:hover,
+.logo:hover {
+  transform: scale(1.12) translateY(-2px);
+}
